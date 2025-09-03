@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-grid {
+    width: 400px;
+    height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container-grid h1 {
+    text-align: center;
+
+    font-size: 80px;
+}
+
+#botoes {
+    width: 500px;
+    height: 50vh;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#decrescimo {
+    width: 120px;
+    height: 40px;
+
+    border: none;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: blue;
+
+    color: white;
+    font-size: 20px;
+
+    cursor: pointer;
+}
+
+#reiniciar {
+    width: 120px;
+    height: 40px;   
+
+    border: none;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: blue;
+
+    color: white;
+    font-size: 20px;
+
+    cursor: pointer;
+}
+
+#aumentar {
+    width: 120px;
+    height: 40px;
+
+    border: none;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: blue;
+
+    color: white;
+    font-size: 20px;
+
+    cursor: pointer;
+}
+
+#macaco {
+    width: 200px;
+}

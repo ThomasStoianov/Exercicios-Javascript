@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-grid {
+    width: 400px;
+    height: 400px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.titulos {
+    width: 400px;
+    height: 150px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.botoes {
+    width: 400px;
+    height: 150px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#numeroAleatorio {
+    width: 140px;
+    height: 40px;
+
+    border: none;
+    border-radius: 5px;
+
+    background-color: blue;
+    color: white;
+    font-size: 15px;
+
+    cursor: pointer;
+}
+
+#reiniciar {
+    width: 100px;
+    height: 40px;
+
+    border: none;
+    border-radius: 5px;
+
+    background-color: blue;
+    color: white;
+    font-size: 15px;
+
+    cursor: pointer;
+}
